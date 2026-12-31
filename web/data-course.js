@@ -1,22 +1,22 @@
-// Course catalog (Study Packs & Cumulative Quizzes)
+// Course catalog (Plain-English titles, Study Packs & Cumulative Quizzes)
 window.COURSE_DATA = {
   "phases": [
     {
       "id": 1,
       "name": "Phase 1",
-      "subtitle": "Foundation & Core Structure",
+      "subtitle": "Basics & Building Blocks",
       "range": "Lessons 1–10"
     },
     {
       "id": 2,
       "name": "Phase 2",
-      "subtitle": "Verbs, Roots & Core Grammar",
+      "subtitle": "Verbs, Patterns & Everyday Grammar",
       "range": "Lessons 11–25"
     },
     {
       "id": 3,
       "name": "Phase 3",
-      "subtitle": "Weak Verbs & Fluency",
+      "subtitle": "Weak Verbs & Full Sentences",
       "range": "Lessons 26–40"
     }
   ],
@@ -24,7 +24,7 @@ window.COURSE_DATA = {
     {
       "id": 1,
       "phase": 1,
-      "title": "Nouns and Adjectives",
+      "title": "Nouns & Adjectives",
       "defaultDone": true,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_01_Study_Pack.pdf",
@@ -59,7 +59,7 @@ window.COURSE_DATA = {
     {
       "id": 2,
       "phase": 1,
-      "title": "Plurals",
+      "title": "Plurals (Sound & Broken)",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_02_Study_Pack.pdf",
@@ -94,7 +94,7 @@ window.COURSE_DATA = {
     {
       "id": 3,
       "phase": 1,
-      "title": "The Declension of Nouns (Cases)",
+      "title": "Noun Endings (3 Cases)",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_03_Study_Pack.pdf",
@@ -129,7 +129,7 @@ window.COURSE_DATA = {
     {
       "id": 4,
       "phase": 1,
-      "title": "Prepositions",
+      "title": "Prepositions (in, on, from, to)",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_04_Study_Pack.pdf",
@@ -164,7 +164,7 @@ window.COURSE_DATA = {
     {
       "id": 5,
       "phase": 1,
-      "title": "First Person Singular Genitive Suffix & Pronoun of Separation",
+      "title": "\"My\" Suffix (-ī) & \"Is\" Separator",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_05_Study_Pack.pdf",
@@ -199,7 +199,7 @@ window.COURSE_DATA = {
     {
       "id": 6,
       "phase": 1,
-      "title": "Demonstratives",
+      "title": "\"This\" & \"That\" (Demonstratives)",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_06_Study_Pack.pdf",
@@ -234,7 +234,7 @@ window.COURSE_DATA = {
     {
       "id": 7,
       "phase": 1,
-      "title": "Idafa (Possessive Construct)",
+      "title": "\"Of\" Phrases (Idafa / Possession)",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_07_Study_Pack.pdf",
@@ -269,7 +269,7 @@ window.COURSE_DATA = {
     {
       "id": 8,
       "phase": 1,
-      "title": "The Perfect Tense (Past Tense Verbs)",
+      "title": "Past Tense Verbs",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_08_Study_Pack.pdf",
@@ -304,7 +304,7 @@ window.COURSE_DATA = {
     {
       "id": 9,
       "phase": 1,
-      "title": "Pronominal Suffixes",
+      "title": "Attached Pronouns (his, her, their)",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_09_Study_Pack.pdf",
@@ -339,7 +339,7 @@ window.COURSE_DATA = {
     {
       "id": 10,
       "phase": 1,
-      "title": "The Particle mā",
+      "title": "The Word mā (not / what / whatever)",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_10_Study_Pack.pdf",
@@ -374,7 +374,7 @@ window.COURSE_DATA = {
     {
       "id": 11,
       "phase": 2,
-      "title": "kull, baʿḍ, Accusative of Time",
+      "title": "\"All\" (kull), \"Some\" (baʿḍ) & Time Words",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_11_Study_Pack.pdf",
@@ -409,7 +409,7 @@ window.COURSE_DATA = {
     {
       "id": 12,
       "phase": 2,
-      "title": "kāna, qāla, lammā",
+      "title": "\"Was\" (kāna), \"Said\" (qāla) & \"When\" (lammā)",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_12_Study_Pack.pdf",
@@ -444,7 +444,7 @@ window.COURSE_DATA = {
     {
       "id": 13,
       "phase": 2,
-      "title": "The Dual",
+      "title": "Pairs of Two (The Dual)",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_13_Study_Pack.pdf",
@@ -479,7 +479,7 @@ window.COURSE_DATA = {
     {
       "id": 14,
       "phase": 2,
-      "title": "Cardinal Numbers",
+      "title": "Counting Numbers (1–100+)",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_14_Study_Pack.pdf",
@@ -514,7 +514,7 @@ window.COURSE_DATA = {
     {
       "id": 15,
       "phase": 2,
-      "title": "Derived Forms of the Verb (Forms II–X)",
+      "title": "Verb Patterns (Forms II–X)",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_15_Study_Pack.pdf",
@@ -549,7 +549,7 @@ window.COURSE_DATA = {
     {
       "id": 16,
       "phase": 2,
-      "title": "The Imperfect (Present/Future Tense)",
+      "title": "Present & Future Tense Verbs",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_16_Study_Pack.pdf",
@@ -584,7 +584,7 @@ window.COURSE_DATA = {
     {
       "id": 17,
       "phase": 2,
-      "title": "Interrogatives",
+      "title": "Asking Questions (Who, What, Where)",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_17_Study_Pack.pdf",
@@ -619,7 +619,7 @@ window.COURSE_DATA = {
     {
       "id": 18,
       "phase": 2,
-      "title": "The Subjunctive",
+      "title": "\"That / To / Won't\" Verbs (Subjunctive)",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_18_Study_Pack.pdf",
@@ -654,7 +654,7 @@ window.COURSE_DATA = {
     {
       "id": 19,
       "phase": 2,
-      "title": "inna and its Sisters",
+      "title": "\"Indeed\" (inna) & Its Sisters",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_19_Study_Pack.pdf",
@@ -689,7 +689,7 @@ window.COURSE_DATA = {
     {
       "id": 20,
       "phase": 2,
-      "title": "The Jussive",
+      "title": "\"Did Not / Don't\" Short Verbs (Jussive)",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_20_Study_Pack.pdf",
@@ -724,7 +724,7 @@ window.COURSE_DATA = {
     {
       "id": 21,
       "phase": 2,
-      "title": "laysa, idh, idhā, man",
+      "title": "\"Is Not\" (laysa), \"When\" (idh/idhā) & \"Who\"",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_21_Study_Pack.pdf",
@@ -759,7 +759,7 @@ window.COURSE_DATA = {
     {
       "id": 22,
       "phase": 2,
-      "title": "Verbs with a Hamza as one of their Radicals",
+      "title": "Verbs with a Hamza (ء)",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_22_Study_Pack.pdf",
@@ -794,7 +794,7 @@ window.COURSE_DATA = {
     {
       "id": 23,
       "phase": 2,
-      "title": "Relative Sentences (alladhī)",
+      "title": "\"Who / Which / That\" Clauses (alladhī)",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_23_Study_Pack.pdf",
@@ -829,7 +829,7 @@ window.COURSE_DATA = {
     {
       "id": 24,
       "phase": 2,
-      "title": "Assimilated Verbs",
+      "title": "Verbs Starting with و or ي",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_24_Study_Pack.pdf",
@@ -864,7 +864,7 @@ window.COURSE_DATA = {
     {
       "id": 25,
       "phase": 2,
-      "title": "The Elative (Comparatives & Superlatives)",
+      "title": "Bigger & Biggest (Comparisons)",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_25_Study_Pack.pdf",
@@ -899,7 +899,7 @@ window.COURSE_DATA = {
     {
       "id": 26,
       "phase": 3,
-      "title": "Doubled Verbs",
+      "title": "Doubled-Letter Verbs",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_26_Study_Pack.pdf",
@@ -934,7 +934,7 @@ window.COURSE_DATA = {
     {
       "id": 27,
       "phase": 3,
-      "title": "Exceptive Sentences with illā",
+      "title": "\"Except\" Sentences (illā)",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_27_Study_Pack.pdf",
@@ -969,7 +969,7 @@ window.COURSE_DATA = {
     {
       "id": 28,
       "phase": 3,
-      "title": "Hollow Verbs",
+      "title": "Middle-Weak Verbs (e.g. qāla, kāna)",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_28_Study_Pack.pdf",
@@ -1004,7 +1004,7 @@ window.COURSE_DATA = {
     {
       "id": 29,
       "phase": 3,
-      "title": "The Vocative (yā)",
+      "title": "Calling Out (\"O...!\" / yā)",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_29_Study_Pack.pdf",
@@ -1039,7 +1039,7 @@ window.COURSE_DATA = {
     {
       "id": 30,
       "phase": 3,
-      "title": "Defective Verbs",
+      "title": "Weak-Ending Verbs (e.g. daʿā, hadā)",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_30_Study_Pack.pdf",
@@ -1074,7 +1074,7 @@ window.COURSE_DATA = {
     {
       "id": 31,
       "phase": 3,
-      "title": "Ordinal and Other Numbers",
+      "title": "First, Second, Third & Fractions",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_31_Study_Pack.pdf",
@@ -1109,7 +1109,7 @@ window.COURSE_DATA = {
     {
       "id": 32,
       "phase": 3,
-      "title": "The Imperative",
+      "title": "Commands (\"Do!\" / Imperative)",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_32_Study_Pack.pdf",
@@ -1144,7 +1144,7 @@ window.COURSE_DATA = {
     {
       "id": 33,
       "phase": 3,
-      "title": "The Passive",
+      "title": "Passive Voice (\"was done / is known\")",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_33_Study_Pack.pdf",
@@ -1179,7 +1179,7 @@ window.COURSE_DATA = {
     {
       "id": 34,
       "phase": 3,
-      "title": "More about Nouns",
+      "title": "More Noun Patterns & Details",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_34_Study_Pack.pdf",
@@ -1214,7 +1214,7 @@ window.COURSE_DATA = {
     {
       "id": 35,
       "phase": 3,
-      "title": "More on the Accusative",
+      "title": "More Uses of the -a / -an Ending",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_35_Study_Pack.pdf",
@@ -1249,7 +1249,7 @@ window.COURSE_DATA = {
     {
       "id": 36,
       "phase": 3,
-      "title": "Conditional Sentences",
+      "title": "\"If... Then...\" Sentences",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_36_Study_Pack.pdf",
@@ -1284,7 +1284,7 @@ window.COURSE_DATA = {
     {
       "id": 37,
       "phase": 3,
-      "title": "More about an, ʿasā, and laʿalla",
+      "title": "More on \"That\" (an), \"Maybe\" & \"Hopefully\"",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_37_Study_Pack.pdf",
@@ -1319,7 +1319,7 @@ window.COURSE_DATA = {
     {
       "id": 38,
       "phase": 3,
-      "title": "Special Verbs; law-lā",
+      "title": "Special Verbs & \"If Not For\" (law-lā)",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_38_Study_Pack.pdf",
@@ -1354,7 +1354,7 @@ window.COURSE_DATA = {
     {
       "id": 39,
       "phase": 3,
-      "title": "The Energetic; Oaths and Exclamations",
+      "title": "Emphatic Future (\"Surely!\"), Oaths & \"Woe!\"",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_39_Study_Pack.pdf",
@@ -1389,7 +1389,7 @@ window.COURSE_DATA = {
     {
       "id": 40,
       "phase": 3,
-      "title": "Special Uses of mā kāna; Verbs of Wonder, Praise and Blame",
+      "title": "\"Would Not\" (mā kāna), Wonder, Praise & Blame",
       "defaultDone": false,
       "hasInteractive": true,
       "studyPack": "study_packs/Lesson_40_Study_Pack.pdf",

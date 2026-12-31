@@ -1177,6 +1177,43 @@
     return md;
   }
 
+  const GRAMMAR_GLOSSARY = [
+    { term: 'Tanwīn (ـٌ / ـً / ـٍ)', plain: 'The "-n" ending (-un, -an, -in) that means "a / an" (indefinite). Never used together with الـ ("the").' },
+    { term: '3-Letter Root (e.g. ك-ت-ب)', plain: 'The 3 core consonants that carry a family of related meanings (كِتَاب book, كَتَبَ wrote, مَكْتُوب written).' },
+    { term: '3 Word Endings (Cases)', plain: '-u/-un = subject (who does it), -a/-an = object (what gets done to), -i/-in = after prepositions ("in/to/from") or "of" phrases.' },
+    { term: '2-Ending Word (Diptote)', plain: 'A word that never takes tanwīn (-n) and uses -a instead of -i when indefinite (e.g., مَنَافِعُ, أَسْوَدُ).' },
+    { term: 'Sound vs. Broken Plural', plain: 'Sound plural adds an ending (-ūna / -ātun). Broken plural changes the vowels inside the word (like mouse → mice: كِتَاب → كُتُب).' },
+    { term: '"Of" Phrase (Idafa)', plain: 'Two nouns placed side-by-side to mean "X of Y" (e.g., رَسُولُ اللّٰهِ = Messenger of God). The first noun drops الـ and tanwīn.' },
+    { term: 'Sentence Without a Verb (Nominal)', plain: 'Arabic has no present-tense "is/are". Put a definite word + indefinite word together to mean "X is Y" (اللّٰهُ عَزِيزٌ = God is mighty).' },
+    { term: 'Past & Present/Future Tense', plain: 'Past ("Perfect") uses endings for who did it (كَتَبْتُ = I wrote). Present/Future ("Imperfect") uses prefixes (أَكْتُبُ = I write / will write).' },
+    { term: 'Subjunctive (-a verb)', plain: 'Present verb ending changes from -u to -a (or drops final ن) after words like أَنْ ("to/that"), لَنْ ("will never"), or لِـ ("so that").' },
+    { term: 'Shortened Verb (Jussive)', plain: 'Present verb loses its final vowel (or ن) after لَمْ ("did not"), لَا ("don\'t!"), or in "if" sentences.' },
+    { term: 'Command (Imperative)', plain: 'Telling someone to do something ("Read!", "Say!"), formed by trimming the present verb.' },
+    { term: 'Verb Forms (II–X)', plain: 'Predictable patterns added to a 3-letter root that tweak its meaning (e.g., Form II = make/do intensely, Form X = ask for).' },
+    { term: 'Weak Verbs (و / ي / ء)', plain: 'Verbs with و, ي, or ء in their root whose letters stretch or drop slightly (Assimilated = starts with و/ي, Hollow = middle و/ي, Defective = ends with و/ي).' },
+    { term: 'Passive Voice', plain: 'Shifts focus to what happened ("was written / is known") by changing verb vowels to u-i (past) or u-a (present).' },
+    { term: 'Verbal Noun (Maṣdar)', plain: 'The action as a noun (like "reading", "guidance", "forgiveness").' },
+    { term: 'Participle (Doer / Done-to)', plain: 'A noun/adjective from a verb: active = the doer (مُؤْمِن believer), passive = the one acted on (مَكْتُوب written).' },
+    { term: 'Waṣla (Connecting Alif)', plain: 'A silent starting "a" that blends smoothly into the previous word when spoken aloud.' }
+  ];
+
+  function openGlossary() {
+    const body = $('#glossaryBody');
+    if (!body.innerHTML) {
+      body.innerHTML = GRAMMAR_GLOSSARY.map((g) => `
+        <div class="glossary-row">
+          <div class="glossary-term">${esc(g.term)}</div>
+          <div class="glossary-plain">${esc(g.plain)}</div>
+        </div>
+      `).join('');
+    }
+    $('#glossaryModal').classList.remove('hidden');
+  }
+
+  function closeGlossary() {
+    $('#glossaryModal').classList.add('hidden');
+  }
+
   // =========================================================================
   // GLOBAL EVENT DELEGATION & WIRING
   // =========================================================================
@@ -1185,6 +1222,12 @@
       btn.addEventListener('click', () => switchTab(btn.dataset.target));
     });
     $('#brandHomeBtn').addEventListener('click', () => switchTab('roadmap'));
+
+    $('#glossaryBtn').addEventListener('click', openGlossary);
+    $('#closeGlossaryBtn').addEventListener('click', closeGlossary);
+    $('#glossaryModal').addEventListener('click', (e) => {
+      if (e.target === $('#glossaryModal')) closeGlossary();
+    });
 
     $('#themeToggleBtn').addEventListener('click', () => {
       state.theme = state.theme === 'dark' ? 'light' : 'dark';

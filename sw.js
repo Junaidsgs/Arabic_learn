@@ -1,14 +1,14 @@
-const CACHE_NAME = 'quranic-arabic-v4';
+const CACHE_NAME = 'quranic-arabic-v5';
 const CORE_ASSETS = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './web/styles.css?v=4',
-  './web/data-course.js?v=4',
-  './web/data-p1.js?v=4',
-  './web/data-p2.js?v=4',
-  './web/data-p3.js?v=4',
-  './web/app.js?v=4',
+  './web/styles.css?v=5',
+  './web/data-course.js?v=5',
+  './web/data-p1.js?v=5',
+  './web/data-p2.js?v=5',
+  './web/data-p3.js?v=5',
+  './web/app.js?v=5',
   './web/icon.svg',
   './web/icon-192.png',
   './web/icon-512.png'

@@ -1,6 +1,6 @@
 # Lesson 1: Nouns and Adjectives
 
-**Source:** [arabic-through-the-Quran-alan-jones.pdf](file:///Users/junaidahmad/Desktop/Arabic/arabic-through-the-Quran-alan-jones.pdf) (Book pp. 7–15)
+**Source:** *Arabic Through the Qur'an* by Alan Jones (Book pp. 7–15)
 
 ---
 

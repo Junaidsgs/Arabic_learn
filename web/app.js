@@ -1014,8 +1014,13 @@
   }
 
   function ensureReaderLoaded() {
-    const cat = state.lastPdf?.category || 'study_packs';
-    const path = state.lastPdf?.path || 'study_packs/Lesson_02_Study_Pack.pdf';
+    const validCats = ['study_packs', 'quizzes'];
+    const rawCat = state.lastPdf?.category;
+    const cat = validCats.includes(rawCat) ? rawCat : 'study_packs';
+    const rawPath = state.lastPdf?.path || '';
+    const path = (rawPath.startsWith('study_packs/') || rawPath.startsWith('quizzes/'))
+      ? rawPath
+      : 'study_packs/Lesson_02_Study_Pack.pdf';
     const page = state.lastPdf?.page || 1;
     $('#readerCategorySelect').value = cat;
     const finalPath = populateReaderDropdown(cat, path);
